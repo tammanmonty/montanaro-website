@@ -1,0 +1,31 @@
+---
+const links = [
+    { href: '/#', label: 'Home' },
+    { href: '/about', label: 'About' },
+    { href: '/#projects', label: 'Projects' },
+    { href: '/#experience', label: 'Experience' },
+    { href: '/#contact', label: 'Contact' },
+]
+---
+<header>
+    <nav>
+        <a href="/">Tamman Montanaro</a>
+    </nav>
+
+        <!-- Desktop -->
+    <ul class="hidden gap-6 sm:flex">
+      {links.map(({ href, label }) => (
+        <li><a href={href} class="text-muted hover:text-fg no-underline">{label}</a></li>
+      ))}
+    </ul>
+
+    <!-- Mobile: <details> gives a working toggle with no JavaScript -->
+    <details class="relative sm:hidden">
+      <summary class="cursor-pointer list-none text-fg" aria-label="Menu">☰</summary>
+      <ul class="absolute right-0 mt-3 w-40 rounded-lg border border-border bg-bg p-3 shadow-lg">
+        {links.map(({ href, label }) => (
+          <li><a href={href} class="block py-1.5 text-fg no-underline">{label}</a></li>
+        ))}
+      </ul>
+    </details>
+</header>
