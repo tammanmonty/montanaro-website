@@ -38,6 +38,10 @@ All commands are run from the root of the project, from a terminal:
 | `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
 | `npm run astro -- --help` | Get help using the Astro CLI                     |
 
+## Knowledge graph
+
+`graphify-out/` holds a generated knowledge graph of this codebase. It is ignored by git. To create it, run `/graphify` in Claude Code (requires the graphify skill), or `/graphify . --update` to refresh it, then open `graphify-out/graph.html`.
+
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
