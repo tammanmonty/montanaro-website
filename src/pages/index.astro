@@ -1,10 +1,17 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Hero from '@/components/Hero.astro';
-import Counter from '@/components/Counter.tsx';
+import About from '@/components/About.astro';
+import Projects from '@/components/Projects.astro';
+import Experience from '@/components/Experience.astro';
+import Contact from '@/components/Contact.astro';
 ---
 
-<BaseLayout title="HomePage | Tamman Montanaro" description="Welcome to my personal website.">
+<BaseLayout title="HomePage | Tamman Montanaro" description="Welcome to my personal website." >
 	<Hero name="Tamman Montanaro" tagline="I like to build things." />
-	<Counter client:load />
+	<About/>
+	<Projects/>
+	<Experience/>
+	<Contact/>
 </BaseLayout>
+ 

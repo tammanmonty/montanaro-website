@@ -1,10 +1,9 @@
 @import "tailwindcss";
 @import "./palette.css";
-/* @import "./theme.css"; */
-/* @import "./base.css"; */
 
 /* Semantic tokens: light mode defaults */
 :root {
+  --nav-height: 4rem;
   --bg: var(--color-rosy-granite-50);
   --surface: #ffffff;
   --text: var(--color-space-indigo-900);
@@ -16,6 +15,9 @@
 
 /* Dark mode follows the OS setting */
 @media (prefers-color-scheme: dark) {
+  html {
+    scroll-behavior: smooth;
+  }
   :root {
     --bg: var(--color-space-indigo-950);
     --surface: var(--color-space-indigo-900);
@@ -39,9 +41,21 @@
 }
 
 @layer base {
-  html { color-scheme: light dark; }
-  body { @apply bg-bg text-text antialiased; }
-  a { @apply text-accent underline-offset-4 hover:underline; }
-  h1, h2, h3 { @apply font-semibold tracking-tight; }
-  ::selection { @apply bg-highlight text-space-indigo-950; }
+  html {
+    color-scheme: light dark;
+  }
+  body {
+    @apply bg-bg text-text antialiased;
+  }
+  a {
+    @apply text-accent underline-offset-4 hover:underline;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-semibold tracking-tight;
+  }
+  ::selection {
+    @apply bg-highlight text-space-indigo-950;
+  }
 }

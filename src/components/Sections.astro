@@ -1,0 +1,10 @@
+---
+interface Props { id: string; title: string }
+const { id, title } = Astro.props;
+---
+<section id={id} title={title} class="flex min-h-[calc(100svh-var(--nav-height))] items-center">
+    <div class="mx-auto w-full max-w-3xl px-6 py-16">
+        <h2 class="text-3xl font-semibold">{title}</h2>
+        <slot />
+    </div>
+</section>
